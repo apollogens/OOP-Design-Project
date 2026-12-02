@@ -1,0 +1,4 @@
+.next/
+.local/
+.npm-cache/
+package-lock.json

@@ -1,0 +1,110 @@
+.shell {
+  width: min(100%, var(--layout-width));
+  min-height: 100svh;
+  margin-inline: auto;
+  padding: var(--space-3) var(--layout-gutter) var(--space-5);
+}
+
+.header {
+  padding-block-end: var(--space-4);
+}
+
+.wordmark {
+  display: inline-block;
+  font-family: var(--font-condensed);
+  font-size: 2rem;
+  font-weight: 700;
+  letter-spacing: -0.07em;
+  line-height: 1;
+  transform: scaleX(0.82);
+  transform-origin: left center;
+}
+
+.hero {
+  padding-block: clamp(1.25rem, 4vw, 4rem) var(--space-4);
+}
+
+.title {
+  margin: 0;
+}
+
+.editorial {
+  display: block;
+  color: var(--color-red);
+  font-family: var(--font-editorial);
+  font-size: clamp(4.5rem, 15vw, 12.5rem);
+  font-style: italic;
+  font-weight: 500;
+  letter-spacing: -0.095em;
+  line-height: 0.86;
+}
+
+.condensed {
+  display: block;
+  margin-block-start: 0.12em;
+  padding-inline-start: 0.1em;
+  font-family: var(--font-condensed);
+  font-size: clamp(2.95rem, 8.7vw, 7rem);
+  font-weight: 700;
+  letter-spacing: -0.06em;
+  line-height: 1.05;
+  text-transform: uppercase;
+}
+
+.tagline {
+  margin: var(--space-3) 0 0;
+  padding-inline-start: 0.4em;
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+}
+
+.products {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: var(--space-4);
+  margin: 0;
+  padding: 0;
+  border-block-start: var(--border-thin) solid var(--color-rule);
+  list-style: none;
+}
+
+.product {
+  display: grid;
+  grid-template-rows: 1fr auto;
+  justify-items: start;
+  padding: var(--space-3) 0 var(--space-2);
+  border-block-end: var(--border-thin) solid var(--color-rule);
+}
+
+.productImage {
+  width: 100%;
+  height: clamp(10rem, 21vw, 18rem);
+  object-fit: contain;
+  object-position: center bottom;
+}
+
+.productName {
+  grid-row: 2;
+  margin-block-start: var(--space-2);
+  font-family: var(--font-editorial);
+  font-size: clamp(1.4rem, 2.6vw, 2.25rem);
+  font-style: italic;
+  letter-spacing: -0.04em;
+}
+
+@media (max-width: 39rem) {
+  .products {
+    grid-template-columns: 1fr;
+    gap: 0;
+  }
+
+  .product {
+    width: 100%;
+  }
+
+  .productImage {
+    height: 12rem;
+  }
+}

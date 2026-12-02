@@ -1,0 +1,359 @@
+{
+  "schemaVersion": 1,
+  "assets": [
+    {
+      "id": "fluid-vase",
+      "path": "public/assets/products/fluid-vase.webp",
+      "dimensions": {
+        "width": 800,
+        "height": 960
+      },
+      "format": "webp",
+      "bytes": 95230,
+      "sha256": "ea22d4fe7263a62762ffb864e610ec79b1681e5cf54e8b76bfb1693b9897185b",
+      "master": {
+        "path": ".local/masters/fluid-vase.png",
+        "format": "png",
+        "dimensions": {
+          "width": 1145,
+          "height": 1374
+        },
+        "publicationStatus": "private",
+        "sha256": "e1f6dba70d1fc3a6ef1d1b8ba1b4b1c1c88079e0881fb6fbecab874e4f1198bb"
+      },
+      "provenance": "OpenAI ImageGen, original text-to-image candidate; optimized locally with sharp",
+      "publicationStatus": "eligible",
+      "verification": "Visual review on cream and near-black; full silhouette and usable edges; WebP alpha and checksum verified."
+    },
+    {
+      "id": "dome-lamp",
+      "path": "public/assets/products/dome-lamp.webp",
+      "dimensions": {
+        "width": 960,
+        "height": 960
+      },
+      "format": "webp",
+      "bytes": 54258,
+      "sha256": "9c816a5cea9c207f9f90e206b472e3e6ed7e030524691e13d17c42300cf5025b",
+      "master": {
+        "path": ".local/masters/dome-lamp.png",
+        "format": "png",
+        "dimensions": {
+          "width": 1254,
+          "height": 1254
+        },
+        "publicationStatus": "private",
+        "sha256": "b2e18368f4cc97147ff322f5520d5e382b02135ce9dc6a77ad10c552cbfb21d8"
+      },
+      "provenance": "OpenAI ImageGen, original text-to-image candidate; optimized locally with sharp",
+      "publicationStatus": "eligible",
+      "verification": "Visual review on cream and near-black; full silhouette and usable edges; WebP alpha and checksum verified."
+    },
+    {
+      "id": "arc-candleholder",
+      "path": "public/assets/products/arc-candleholder.webp",
+      "dimensions": {
+        "width": 720,
+        "height": 960
+      },
+      "format": "webp",
+      "bytes": 56360,
+      "sha256": "6c415405d2870edb12166dea1fe1e82083a8f3ede2b2b48d3c317b9b86ca1082",
+      "master": {
+        "path": ".local/masters/arc-candleholder.png",
+        "format": "png",
+        "dimensions": {
+          "width": 1086,
+          "height": 1448
+        },
+        "publicationStatus": "private",
+        "sha256": "d8c25f4f1f114295a8041b03504b2354bc8916d03086d54ff04aca28d7451005"
+      },
+      "provenance": "OpenAI ImageGen, original text-to-image candidate; optimized locally with sharp",
+      "publicationStatus": "eligible",
+      "verification": "Visual review on cream and near-black; full silhouette and usable edges; WebP alpha and checksum verified."
+    },
+    {
+      "id": "glass-scallop",
+      "path": "public/assets/materials/glass-scallop.webp",
+      "dimensions": {
+        "width": 960,
+        "height": 643
+      },
+      "format": "webp",
+      "bytes": 127670,
+      "sha256": "4aedb3dad0ac9ac958f149971a1eba0f062cc682171e265d621a75f5e2dd0822",
+      "master": {
+        "path": ".local/masters/glass-scallop.png",
+        "format": "png",
+        "dimensions": {
+          "width": 1536,
+          "height": 1024
+        },
+        "publicationStatus": "private",
+        "sha256": "0d2b3597c77cb8a3db433c11bea11d2517533c5691aefb40cfb8719af62862e9"
+      },
+      "provenance": "OpenAI ImageGen, original text-to-image candidate; optimized locally with sharp",
+      "publicationStatus": "eligible",
+      "verification": "Viewed on cream and near-black; transparent center and complete silhouette; alpha and checksum verified. Static overlay only."
+    },
+    {
+      "id": "glass-ornate",
+      "path": "public/assets/materials/glass-ornate.webp",
+      "dimensions": {
+        "width": 960,
+        "height": 643
+      },
+      "format": "webp",
+      "bytes": 134526,
+      "sha256": "248cd42725f56882e94dbc1e05b4bd41b013b5e4b27c92a1350cd0ce475381d8",
+      "master": {
+        "path": ".local/masters/glass-ornate.png",
+        "format": "png",
+        "dimensions": {
+          "width": 1536,
+          "height": 1024
+        },
+        "publicationStatus": "private",
+        "sha256": "e07d4bd9bb6b5087ef149929d0fd673f41c8b0eb85f078a6e7a0e8e04c421789"
+      },
+      "provenance": "OpenAI ImageGen, original text-to-image candidate; optimized locally with sharp",
+      "publicationStatus": "eligible",
+      "verification": "Viewed on cream and near-black; transparent center and complete silhouette; alpha and checksum verified. Static overlay only."
+    },
+    {
+      "id": "glass-oval",
+      "path": "public/assets/materials/glass-oval.webp",
+      "dimensions": {
+        "width": 694,
+        "height": 960
+      },
+      "format": "webp",
+      "bytes": 174898,
+      "sha256": "a9d71c51a2da3a2d302a580743b4a952f5f08f0bb425fc23594d390974a7f594",
+      "master": {
+        "path": ".local/masters/glass-oval.png",
+        "format": "png",
+        "dimensions": {
+          "width": 1067,
+          "height": 1475
+        },
+        "publicationStatus": "private",
+        "sha256": "04aca02352297ad48586343aa4bea18f320b4afd56d0c5c759940eb11fe5ac26"
+      },
+      "provenance": "OpenAI ImageGen, original text-to-image candidate; optimized locally with sharp",
+      "publicationStatus": "eligible",
+      "verification": "Viewed on cream and near-black; transparent center and complete silhouette; alpha and checksum verified. Static overlay only."
+    },
+    {
+      "id": "hero-tray",
+      "path": "public/assets/materials/hero-tray.webp",
+      "dimensions": {
+        "width": 960,
+        "height": 480
+      },
+      "format": "webp",
+      "bytes": 49514,
+      "sha256": "113a8b7bdf950737370490910c6f7a5777f360f78167778ee37471446767ba84",
+      "master": {
+        "path": ".local/masters/hero-tray.png",
+        "format": "png",
+        "dimensions": {
+          "width": 1774,
+          "height": 887
+        },
+        "publicationStatus": "private",
+        "sha256": "3b7189caebc0bc6d70ded060fc42e50d4c497f3fb47c3f4fdbfd369fbdfdd4d9"
+      },
+      "provenance": "OpenAI ImageGen, original text-to-image candidate; optimized locally with sharp",
+      "publicationStatus": "eligible",
+      "verification": "Viewed on cream and near-black; complete silhouette and usable edges; alpha and checksum verified."
+    },
+    {
+      "id": "collection-frame",
+      "path": "public/assets/materials/collection-frame.webp",
+      "dimensions": {
+        "width": 960,
+        "height": 540
+      },
+      "format": "webp",
+      "bytes": 62420,
+      "sha256": "d1b799d354d6835aa342e29130154141aff28e64d82b285ba61093828859a356",
+      "master": {
+        "path": ".local/masters/collection-frame.png",
+        "format": "png",
+        "dimensions": {
+          "width": 1672,
+          "height": 941
+        },
+        "publicationStatus": "private",
+        "sha256": "2861d28037c2af7599a38ff36602947578d469766043b373f507207c266638d9"
+      },
+      "provenance": "OpenAI ImageGen, original text-to-image candidate; optimized locally with sharp",
+      "publicationStatus": "eligible",
+      "verification": "Viewed on cream and near-black; complete silhouette and usable edges; alpha and checksum verified."
+    },
+    {
+      "id": "sculptural-bowl",
+      "path": "public/assets/materials/sculptural-bowl.webp",
+      "dimensions": {
+        "width": 960,
+        "height": 640
+      },
+      "format": "webp",
+      "bytes": 74692,
+      "sha256": "930ab968eb15e657ec85aaef0734954fe21e623f4bcb16b9f1acbf81736152aa",
+      "master": {
+        "path": ".local/masters/sculptural-bowl.png",
+        "format": "png",
+        "dimensions": {
+          "width": 1536,
+          "height": 1024
+        },
+        "publicationStatus": "private",
+        "sha256": "5a4bb05746b23b3e0e68ba771e30c840d54968248ede84c0f174a98f4c735816"
+      },
+      "provenance": "OpenAI ImageGen, original text-to-image candidate; optimized locally with sharp",
+      "publicationStatus": "eligible",
+      "verification": "Viewed on cream and near-black; complete silhouette and usable edges; alpha and checksum verified."
+    },
+    {
+      "id": "about-plate",
+      "path": "public/assets/materials/about-plate.webp",
+      "dimensions": {
+        "width": 960,
+        "height": 960
+      },
+      "format": "webp",
+      "bytes": 230164,
+      "sha256": "c027a9628788eb7daf2e175493c7e0946d232ca0166f67c95edb75798941a9d5",
+      "master": {
+        "path": ".local/masters/about-plate.png",
+        "format": "png",
+        "dimensions": {
+          "width": 1254,
+          "height": 1254
+        },
+        "publicationStatus": "private",
+        "sha256": "ed73d1e3c51216b56ab0b80ab030672578fa028c1bdfe641e0c7196545c1874e"
+      },
+      "provenance": "OpenAI ImageGen, original text-to-image candidate; optimized locally with sharp",
+      "publicationStatus": "eligible",
+      "verification": "Viewed on cream and near-black; complete silhouette and usable edges; alpha and checksum verified."
+    }
+  ],
+  "references": [
+    {
+      "id": "home",
+      "path": null,
+      "dimensions": {
+        "width": 1332,
+        "height": 750
+      },
+      "format": "chat image",
+      "provenance": "Owner-provided conversation reference",
+      "publicationStatus": "private",
+      "verification": "Visible in chat; no local source file available."
+    },
+    {
+      "id": "shop",
+      "path": null,
+      "dimensions": {
+        "width": 1332,
+        "height": 750
+      },
+      "format": "chat image",
+      "provenance": "Owner-provided conversation reference",
+      "publicationStatus": "private",
+      "verification": "Visible in chat; no local source file available."
+    },
+    {
+      "id": "collections",
+      "path": null,
+      "dimensions": {
+        "width": 1332,
+        "height": 750
+      },
+      "format": "chat image",
+      "provenance": "Owner-provided conversation reference",
+      "publicationStatus": "private",
+      "verification": "Visible in chat; no local source file available."
+    },
+    {
+      "id": "about",
+      "path": null,
+      "dimensions": {
+        "width": 1331,
+        "height": 751
+      },
+      "format": "chat image",
+      "provenance": "Owner-provided conversation reference",
+      "publicationStatus": "private",
+      "verification": "Visible in chat; no local source file available."
+    },
+    {
+      "id": "cart",
+      "path": null,
+      "dimensions": {
+        "width": 1332,
+        "height": 750
+      },
+      "format": "chat image",
+      "provenance": "Owner-provided conversation reference",
+      "publicationStatus": "private",
+      "verification": "Visible in chat twice; no local source file available."
+    },
+    {
+      "id": "navigation",
+      "path": null,
+      "dimensions": null,
+      "format": "text",
+      "provenance": "Owner-provided conversation reference",
+      "publicationStatus": "private",
+      "verification": "Compact dropdown requirements are available in the phase brief; no distinct open-state image is available."
+    }
+  ],
+  "pending": [
+    {
+      "id": "glass-fracture",
+      "path": null,
+      "dimensions": null,
+      "format": "undecided",
+      "provenance": "To be authored for the catalog reveal",
+      "publicationStatus": "pending",
+      "verification": "Crack masks, fragments, and optical treatment depend on the 2.5D prototype."
+    },
+    {
+      "id": "production-wordmark",
+      "path": null,
+      "dimensions": null,
+      "format": "svg",
+      "provenance": "Owner-approved master to be confirmed",
+      "publicationStatus": "pending",
+      "verification": "Foundation uses a provisional typeset wordmark and vector favicon."
+    },
+    {
+      "id": "interface-icons",
+      "path": null,
+      "dimensions": null,
+      "format": "svg",
+      "provenance": "To be authored with navigation and cart controls",
+      "publicationStatus": "pending",
+      "verification": "Deferred to the screens that use them."
+    }
+  ],
+  "additional": [
+    {
+      "id": "favicon-wordmark",
+      "path": "src/app/icon.svg",
+      "dimensions": {
+        "width": 64,
+        "height": 64
+      },
+      "format": "svg",
+      "provenance": "Original vector construction based on the owner’s wordmark reference",
+      "publicationStatus": "eligible",
+      "verification": "Built as the app icon; provisional mark."
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+:root {
+  color-scheme: light;
+  --color-cream: #f3e8dd;
+  --color-red: #b30808;
+  --color-ink: #101010;
+  --color-chrome: #c4c1bc;
+  --color-muted: #645951;
+  --color-rule: #b8aba0;
+  --font-editorial: "Bodoni Moda Variable", Georgia, serif;
+  --font-condensed: "Oswald Variable", "Arial Narrow", sans-serif;
+  --font-ui: "Manrope Variable", system-ui, sans-serif;
+  --layout-gutter: clamp(1.25rem, 5vw, 5rem);
+  --layout-width: 90rem;
+  --space-1: 0.5rem;
+  --space-2: 1rem;
+  --space-3: 1.5rem;
+  --space-4: 2rem;
+  --space-5: 3rem;
+  --border-thin: 1px;
+  --motion-fast: 200ms;
+  --motion-medium: 450ms;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --motion-fast: 0ms;
+    --motion-medium: 0ms;
+  }
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: var(--color-cream);
+  color: var(--color-ink);
+  font-family: var(--font-ui);
+}
+
+:focus-visible {
+  outline: 2px solid var(--color-red);
+  outline-offset: 4px;
+}
