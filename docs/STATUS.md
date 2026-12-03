@@ -1,5 +1,15 @@
 # Verification status
 
+## Local Git checkpoint · 2026-12-04
+
+The checkpoint updates the README and records verification of the storefront at `e3a0f07`. Application files, dependencies, CI configuration, and visual baselines were unchanged.
+
+- PASS · `NEXT_TELEMETRY_DISABLED=1 npm run verify` checked formatting, lint, types, 10 unit tests, 35 public images, and the production build.
+- PASS · `OOP_TEST_SERVER=production npm run test:regression` passed all 109 runs across Chromium and WebKit.
+- PASS · Chrome smoke on the development server verified Shop at 390 px, loaded fonts and images, and keyboard price reveal and focus. No runtime or hydration errors were observed.
+- BLOCKED · The built-in browser host was unavailable. The Chrome smoke supplied separate evidence.
+- NOT RUN · Visual snapshot suite. The existing baselines were preserved.
+
 ## Phase 08 portfolio release · 2026-12-04
 
 The candidate prepares the English storefront for a proposed v1.0.0. The source and test tree was committed as `4d079359a11aef8a280c56ca1b7a48b337bb55be` on local `main`.
