@@ -23,7 +23,101 @@
       },
       "provenance": "OpenAI ImageGen, original text-to-image candidate; optimized locally with sharp",
       "publicationStatus": "eligible",
-      "verification": "Visual review on cream and near-black; full silhouette and usable edges; WebP alpha and checksum verified."
+      "verification": "Visual review on cream and near-black; full silhouette and usable edges; WebP alpha and checksum verified. Responsive WebP variants are encoded directly from the verified PNG master. Reviewed representative variant mattes on cream and near-black.",
+      "variants": [
+        {
+          "path": "public/assets/products/fluid-vase-320w.webp",
+          "dimensions": {
+            "width": 320,
+            "height": 384
+          },
+          "format": "webp",
+          "bytes": 24276,
+          "sha256": "6b5e1bcd7d47c0013235ca89aae899e7023eac0a9f2af7542417005e22281ba1",
+          "publicationStatus": "eligible"
+        },
+        {
+          "path": "public/assets/products/fluid-vase-512w.webp",
+          "dimensions": {
+            "width": 512,
+            "height": 614
+          },
+          "format": "webp",
+          "bytes": 46796,
+          "sha256": "93714ee4894d81b8c1c6babf308ad79bea65304847b49b5a5d51f38449d0ca9a",
+          "publicationStatus": "eligible"
+        }
+      ]
+    },
+    {
+      "id": "fluid-vase-home",
+      "path": "public/assets/products/fluid-vase-home.webp",
+      "dimensions": {
+        "width": 800,
+        "height": 960
+      },
+      "format": "webp",
+      "bytes": 86396,
+      "sha256": "b84386185073db75d0839cae2db72420fbeaa3dce33d79058cf992154e5760e1",
+      "publicationStatus": "eligible",
+      "master": {
+        "path": ".local/masters/fluid-vase.png",
+        "format": "png",
+        "dimensions": {
+          "width": 1145,
+          "height": 1374
+        },
+        "publicationStatus": "private",
+        "sha256": "e1f6dba70d1fc3a6ef1d1b8ba1b4b1c1c88079e0881fb6fbecab874e4f1198bb"
+      },
+      "provenance": "Home composition adapted from the canonical ImageGen master using a row-dependent horizontal remap with premultiplied-alpha interpolation; encoded once with sharp.",
+      "verification": "Home art direction: body compressed to 75% and bloom widened to 118%, with a continuous stem transition. Reviewed native-resolution cream and near-black composites. All derivatives retain canvas-edge alpha at or below 1; full size is bounded by the 1145px master.",
+      "variants": [
+        {
+          "path": "public/assets/products/fluid-vase-home-320w.webp",
+          "dimensions": {
+            "width": 320,
+            "height": 384
+          },
+          "format": "webp",
+          "bytes": 21864,
+          "sha256": "c5bb14978bb10701143a7181c9839753aa999a8f0a281bff7e452ef066e55677",
+          "publicationStatus": "eligible"
+        },
+        {
+          "path": "public/assets/products/fluid-vase-home-512w.webp",
+          "dimensions": {
+            "width": 512,
+            "height": 614
+          },
+          "format": "webp",
+          "bytes": 41218,
+          "sha256": "46d41472c18dc170bbb3431685e09661eeae78e2d0a95717858dc6f6082b6b4d",
+          "publicationStatus": "eligible"
+        },
+        {
+          "path": "public/assets/products/fluid-vase-home-640w.webp",
+          "dimensions": {
+            "width": 640,
+            "height": 768
+          },
+          "format": "webp",
+          "bytes": 57388,
+          "sha256": "606e8865933c008a59baa9ca85492e7e8c664d34613bf6bd464926c453eae0e2",
+          "publicationStatus": "eligible"
+        },
+        {
+          "path": "public/assets/products/fluid-vase-home-1145w.webp",
+          "dimensions": {
+            "width": 1145,
+            "height": 1374
+          },
+          "format": "webp",
+          "bytes": 147288,
+          "sha256": "b26869c99edfed22f81515909dd38b681d7de81d85f1546b9a74c4695dddd467",
+          "publicationStatus": "eligible"
+        }
+      ]
     },
     {
       "id": "dome-lamp",
@@ -47,7 +141,42 @@
       },
       "provenance": "OpenAI ImageGen, original text-to-image candidate; optimized locally with sharp",
       "publicationStatus": "eligible",
-      "verification": "Visual review on cream and near-black; full silhouette and usable edges; WebP alpha and checksum verified."
+      "verification": "Visual review on cream and near-black; full silhouette and usable edges; WebP alpha and checksum verified. Responsive WebP variants are encoded directly from the verified PNG master. Reviewed representative variant mattes on cream and near-black.",
+      "variants": [
+        {
+          "path": "public/assets/products/dome-lamp-320w.webp",
+          "dimensions": {
+            "width": 320,
+            "height": 320
+          },
+          "format": "webp",
+          "bytes": 12026,
+          "sha256": "957a111125111a14f96578d28c5f59e00309a7f6a1d96c496d1c361e67a964ba",
+          "publicationStatus": "eligible"
+        },
+        {
+          "path": "public/assets/products/dome-lamp-512w.webp",
+          "dimensions": {
+            "width": 512,
+            "height": 512
+          },
+          "format": "webp",
+          "bytes": 21410,
+          "sha256": "442c57e3996da2d53987517a80f4d251ad39ce3ffbc80547254cb596cdb365e6",
+          "publicationStatus": "eligible"
+        },
+        {
+          "path": "public/assets/products/dome-lamp-640w.webp",
+          "dimensions": {
+            "width": 640,
+            "height": 640
+          },
+          "format": "webp",
+          "bytes": 29292,
+          "sha256": "0b4cbd87c5718c9f308256bfbc3a2339a02cf167cf99d586409d5a6d3b0d12ac",
+          "publicationStatus": "eligible"
+        }
+      ]
     },
     {
       "id": "arc-candleholder",
@@ -81,8 +210,8 @@
         "height": 643
       },
       "format": "webp",
-      "bytes": 127670,
-      "sha256": "4aedb3dad0ac9ac958f149971a1eba0f062cc682171e265d621a75f5e2dd0822",
+      "bytes": 198300,
+      "sha256": "717d1ee11533d7ff116876b81f596ec8560f84174877b060dfe9ab3cd348d84a",
       "master": {
         "path": ".local/masters/glass-scallop.png",
         "format": "png",
@@ -93,9 +222,9 @@
         "publicationStatus": "private",
         "sha256": "0d2b3597c77cb8a3db433c11bea11d2517533c5691aefb40cfb8719af62862e9"
       },
-      "provenance": "OpenAI ImageGen, original text-to-image candidate; optimized locally with sharp",
+      "provenance": "Existing OpenAI ImageGen master; locally graded transmission alpha, warm highlights, and bevel detail",
       "publicationStatus": "eligible",
-      "verification": "Viewed on cream and near-black; transparent center and complete silhouette; alpha and checksum verified. Static overlay only."
+      "verification": "Compared on cream and dark backgrounds; transparent center, full silhouette, and alpha verified. Same texture used by the fragment renderer."
     },
     {
       "id": "glass-ornate",
@@ -105,8 +234,8 @@
         "height": 643
       },
       "format": "webp",
-      "bytes": 134526,
-      "sha256": "248cd42725f56882e94dbc1e05b4bd41b013b5e4b27c92a1350cd0ce475381d8",
+      "bytes": 187176,
+      "sha256": "320ba469d11e0ac7051e3e76846497315f2389796df1796195c0f3a9fa0e91a5",
       "master": {
         "path": ".local/masters/glass-ornate.png",
         "format": "png",
@@ -117,9 +246,9 @@
         "publicationStatus": "private",
         "sha256": "e07d4bd9bb6b5087ef149929d0fd673f41c8b0eb85f078a6e7a0e8e04c421789"
       },
-      "provenance": "OpenAI ImageGen, original text-to-image candidate; optimized locally with sharp",
+      "provenance": "Existing OpenAI ImageGen master; locally graded transmission alpha, warm highlights, and bevel detail",
       "publicationStatus": "eligible",
-      "verification": "Viewed on cream and near-black; transparent center and complete silhouette; alpha and checksum verified. Static overlay only."
+      "verification": "Compared on cream and dark backgrounds; transparent center, full silhouette, and alpha verified. Same texture used by the fragment renderer."
     },
     {
       "id": "glass-oval",
@@ -129,8 +258,8 @@
         "height": 960
       },
       "format": "webp",
-      "bytes": 174898,
-      "sha256": "a9d71c51a2da3a2d302a580743b4a952f5f08f0bb425fc23594d390974a7f594",
+      "bytes": 249220,
+      "sha256": "fede1e0111a8af7d8d9e49b1316e0aab5f58c0d0718066de4cc1cb8295eb6cdc",
       "master": {
         "path": ".local/masters/glass-oval.png",
         "format": "png",
@@ -141,9 +270,9 @@
         "publicationStatus": "private",
         "sha256": "04aca02352297ad48586343aa4bea18f320b4afd56d0c5c759940eb11fe5ac26"
       },
-      "provenance": "OpenAI ImageGen, original text-to-image candidate; optimized locally with sharp",
+      "provenance": "Existing OpenAI ImageGen master; locally graded transmission alpha, warm highlights, and bevel detail",
       "publicationStatus": "eligible",
-      "verification": "Viewed on cream and near-black; transparent center and complete silhouette; alpha and checksum verified. Static overlay only."
+      "verification": "Compared on cream and dark backgrounds; transparent center, full silhouette, and alpha verified. Same texture used by the fragment renderer."
     },
     {
       "id": "hero-tray",
@@ -167,7 +296,53 @@
       },
       "provenance": "OpenAI ImageGen, original text-to-image candidate; optimized locally with sharp",
       "publicationStatus": "eligible",
-      "verification": "Viewed on cream and near-black; complete silhouette and usable edges; alpha and checksum verified."
+      "verification": "Original and native-size derivative reviewed on cream and near-black. Responsive WebPs are direct encodes of the unchanged master with alpha and checksums verified. The widest resource is the 1774px master width.",
+      "variants": [
+        {
+          "path": "public/assets/materials/hero-tray-480w.webp",
+          "dimensions": {
+            "width": 480,
+            "height": 240
+          },
+          "format": "webp",
+          "bytes": 17080,
+          "sha256": "a4dd1f7d2d637b3ab152d9a9332e243d858fef902f768c884a4153055e964f9b",
+          "publicationStatus": "eligible"
+        },
+        {
+          "path": "public/assets/materials/hero-tray-640w.webp",
+          "dimensions": {
+            "width": 640,
+            "height": 320
+          },
+          "format": "webp",
+          "bytes": 25340,
+          "sha256": "f2b388447fe9b0a7ed2731e5aac61be89d359dcf4f655f517183e40a1fba5527",
+          "publicationStatus": "eligible"
+        },
+        {
+          "path": "public/assets/materials/hero-tray-1280w.webp",
+          "dimensions": {
+            "width": 1280,
+            "height": 640
+          },
+          "format": "webp",
+          "bytes": 74330,
+          "sha256": "7d4ec2e341742964bb639336cc71603aca1ff033e54b625c6abe1452ffe7b329",
+          "publicationStatus": "eligible"
+        },
+        {
+          "path": "public/assets/materials/hero-tray-1774w.webp",
+          "dimensions": {
+            "width": 1774,
+            "height": 887
+          },
+          "format": "webp",
+          "bytes": 118272,
+          "sha256": "70b734f41e3898380e29f14f8b316d7d6279686869b76cd3d0c693f725fd21d9",
+          "publicationStatus": "eligible"
+        }
+      ]
     },
     {
       "id": "collection-frame",
@@ -191,7 +366,42 @@
       },
       "provenance": "OpenAI ImageGen, original text-to-image candidate; optimized locally with sharp",
       "publicationStatus": "eligible",
-      "verification": "Viewed on cream and near-black; complete silhouette and usable edges; alpha and checksum verified."
+      "verification": "Viewed on cream and near-black; complete silhouette and usable edges; alpha and checksum verified. Responsive WebP variants are encoded directly from the verified PNG master. Reviewed representative variant mattes on cream and near-black.",
+      "variants": [
+        {
+          "path": "public/assets/materials/collection-frame-384w.webp",
+          "dimensions": {
+            "width": 384,
+            "height": 216
+          },
+          "format": "webp",
+          "bytes": 16274,
+          "sha256": "490d44ef8668303dff62e544588aa4fab05b119004e72b66d5e215c6155d645d",
+          "publicationStatus": "eligible"
+        },
+        {
+          "path": "public/assets/materials/collection-frame-560w.webp",
+          "dimensions": {
+            "width": 560,
+            "height": 315
+          },
+          "format": "webp",
+          "bytes": 26110,
+          "sha256": "1f50747caa40eef57394b86135c1617a915a4eb8c03797980708909cb843da61",
+          "publicationStatus": "eligible"
+        },
+        {
+          "path": "public/assets/materials/collection-frame-768w.webp",
+          "dimensions": {
+            "width": 768,
+            "height": 432
+          },
+          "format": "webp",
+          "bytes": 43096,
+          "sha256": "0945b64c1ae4e55a17498aa1b76c5f043d606ce514f6f0646e024e4aa5cabe24",
+          "publicationStatus": "eligible"
+        }
+      ]
     },
     {
       "id": "sculptural-bowl",
@@ -215,7 +425,42 @@
       },
       "provenance": "OpenAI ImageGen, original text-to-image candidate; optimized locally with sharp",
       "publicationStatus": "eligible",
-      "verification": "Viewed on cream and near-black; complete silhouette and usable edges; alpha and checksum verified."
+      "verification": "Viewed on cream and near-black; complete silhouette and usable edges; alpha and checksum verified. Responsive WebP variants are encoded directly from the verified PNG master. Reviewed representative variant mattes on cream and near-black.",
+      "variants": [
+        {
+          "path": "public/assets/materials/sculptural-bowl-320w.webp",
+          "dimensions": {
+            "width": 320,
+            "height": 213
+          },
+          "format": "webp",
+          "bytes": 16388,
+          "sha256": "9c5c321562f9461d22417a2b4b840f7ee47fce334b12d5bce420bc3c1d13d77a",
+          "publicationStatus": "eligible"
+        },
+        {
+          "path": "public/assets/materials/sculptural-bowl-512w.webp",
+          "dimensions": {
+            "width": 512,
+            "height": 341
+          },
+          "format": "webp",
+          "bytes": 30156,
+          "sha256": "d0d84121887d9fa9987d64c8b15f4eb7df0c5856156284512e05d1c494ad5c22",
+          "publicationStatus": "eligible"
+        },
+        {
+          "path": "public/assets/materials/sculptural-bowl-640w.webp",
+          "dimensions": {
+            "width": 640,
+            "height": 427
+          },
+          "format": "webp",
+          "bytes": 41068,
+          "sha256": "fb1fe681a540976ba586a9fd9db0fdae27ed2d42c2c3cc3a8b632a46c877ceb1",
+          "publicationStatus": "eligible"
+        }
+      ]
     },
     {
       "id": "about-plate",
@@ -239,33 +484,79 @@
       },
       "provenance": "OpenAI ImageGen, original text-to-image candidate; optimized locally with sharp",
       "publicationStatus": "eligible",
-      "verification": "Viewed on cream and near-black; complete silhouette and usable edges; alpha and checksum verified."
+      "verification": "Viewed on cream and near-black; complete silhouette and usable edges; alpha and checksum verified. Responsive WebP variants are encoded directly from the verified PNG master. Reviewed representative variant mattes on cream and near-black.",
+      "variants": [
+        {
+          "path": "public/assets/materials/about-plate-320w.webp",
+          "dimensions": {
+            "width": 320,
+            "height": 320
+          },
+          "format": "webp",
+          "bytes": 42678,
+          "sha256": "36330d268f83197416d07389c98eed1d26cc7044da507610256bb5b8dd94726c",
+          "publicationStatus": "eligible"
+        },
+        {
+          "path": "public/assets/materials/about-plate-480w.webp",
+          "dimensions": {
+            "width": 480,
+            "height": 480
+          },
+          "format": "webp",
+          "bytes": 85958,
+          "sha256": "219ef95609d89213050427c1d28132b50ac75783d1baf34b333d8536fae86beb",
+          "publicationStatus": "eligible"
+        },
+        {
+          "path": "public/assets/materials/about-plate-640w.webp",
+          "dimensions": {
+            "width": 640,
+            "height": 640
+          },
+          "format": "webp",
+          "bytes": 147576,
+          "sha256": "3e454907aba92cd80cd0d404b35d7d376b7337b9775db4d7bda0fdf88bdd23d8",
+          "publicationStatus": "eligible"
+        },
+        {
+          "path": "public/assets/materials/about-plate-768w.webp",
+          "dimensions": {
+            "width": 768,
+            "height": 768
+          },
+          "format": "webp",
+          "bytes": 204998,
+          "sha256": "5000c4ec6def83b642d53b81c58c059423e635194832f20bbf4fbdad5b12780a",
+          "publicationStatus": "eligible"
+        }
+      ]
     }
   ],
   "references": [
     {
       "id": "home",
-      "path": null,
+      "path": ".local/qa/phase-021/reference/concept-1.png",
       "dimensions": {
         "width": 1332,
         "height": 750
       },
-      "format": "chat image",
+      "format": "png",
       "provenance": "Owner-provided conversation reference",
       "publicationStatus": "private",
-      "verification": "Visible in chat; no local source file available."
+      "verification": "Original conversation image recovered for private visual comparison at 1332 × 750."
     },
     {
       "id": "shop",
-      "path": null,
+      "path": ".local/qa/phase-021/reference/concept-2.png",
       "dimensions": {
         "width": 1332,
         "height": 750
       },
-      "format": "chat image",
+      "format": "png",
       "provenance": "Owner-provided conversation reference",
       "publicationStatus": "private",
-      "verification": "Visible in chat; no local source file available."
+      "verification": "Original conversation image recovered for private visual comparison at 1332 × 750."
     },
     {
       "id": "collections",
@@ -277,7 +568,7 @@
       "format": "chat image",
       "provenance": "Owner-provided conversation reference",
       "publicationStatus": "private",
-      "verification": "Visible in chat; no local source file available."
+      "verification": "Reviewed against the owner-provided 1332 × 750 reference in the Phase 05 conversation."
     },
     {
       "id": "about",
@@ -289,19 +580,19 @@
       "format": "chat image",
       "provenance": "Owner-provided conversation reference",
       "publicationStatus": "private",
-      "verification": "Visible in chat; no local source file available."
+      "verification": "Owner resupplied the 1331 × 751 original in Phase 08 for comparison. Reference remains private in the project conversation."
     },
     {
       "id": "cart",
-      "path": null,
+      "path": ".local/qa/phase-021/reference/cart-price.png",
       "dimensions": {
         "width": 1332,
         "height": 750
       },
-      "format": "chat image",
+      "format": "png",
       "provenance": "Owner-provided conversation reference",
       "publicationStatus": "private",
-      "verification": "Visible in chat twice; no local source file available."
+      "verification": "Recovered from the project conversation and checked for the Arc Candleholder price."
     },
     {
       "id": "navigation",
@@ -315,34 +606,49 @@
   ],
   "pending": [
     {
-      "id": "glass-fracture",
-      "path": null,
-      "dimensions": null,
-      "format": "undecided",
-      "provenance": "To be authored for the catalog reveal",
-      "publicationStatus": "pending",
-      "verification": "Crack masks, fragments, and optical treatment depend on the 2.5D prototype."
-    },
-    {
       "id": "production-wordmark",
       "path": null,
       "dimensions": null,
       "format": "svg",
       "provenance": "Owner-approved master to be confirmed",
       "publicationStatus": "pending",
-      "verification": "Foundation uses a provisional typeset wordmark and vector favicon."
+      "verification": "The header has a reviewed vector reconstruction. An owner-approved master remains open."
     },
     {
-      "id": "interface-icons",
+      "id": "future-interface-icons",
       "path": null,
       "dimensions": null,
       "format": "svg",
-      "provenance": "To be authored with navigation and cart controls",
+      "provenance": "To be authored with storefront controls",
       "publicationStatus": "pending",
       "verification": "Deferred to the screens that use them."
     }
   ],
   "additional": [
+    {
+      "id": "glass-fracture",
+      "path": "src/app/shop/fracture.ts",
+      "dimensions": {
+        "width": 100,
+        "height": 100
+      },
+      "format": "svg and css geometry",
+      "provenance": "Crack and shard geometry follows the three existing glass plate contours",
+      "publicationStatus": "eligible",
+      "verification": "Plate-specific SVG cracks and projected Canvas shards share the visible plate boundary."
+    },
+    {
+      "id": "site-wordmark",
+      "path": "src/components/site-header/site-header.tsx",
+      "dimensions": {
+        "width": 55,
+        "height": 42
+      },
+      "format": "svg",
+      "provenance": "Original vector reconstruction of the owner’s conversation reference",
+      "publicationStatus": "eligible",
+      "verification": "Rendered in the shared header and compared against the reference."
+    },
     {
       "id": "favicon-wordmark",
       "path": "src/app/icon.svg",
@@ -354,6 +660,20 @@
       "provenance": "Original vector construction based on the owner’s wordmark reference",
       "publicationStatus": "eligible",
       "verification": "Built as the app icon; provisional mark."
+    },
+    {
+      "id": "social-preview",
+      "path": "public/social-preview.jpg",
+      "dimensions": {
+        "width": 1200,
+        "height": 630
+      },
+      "format": "jpeg",
+      "bytes": 110585,
+      "sha256": "2d754d920519754e720818e33a79b894522b5d3723d40ed4a5a2aa0e796bb653",
+      "provenance": "Screen capture of the production-built Home route in Chrome at 1200 × 630 CSS px, DPR 1.",
+      "publicationStatus": "eligible",
+      "verification": "Reviewed the JPEG, wordmark, type and composition without browser chrome. Distribution follows the underlying asset rights."
     }
   ]
 }

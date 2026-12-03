@@ -1,0 +1,26 @@
+.page {
+  max-width: var(--layout-width);
+  min-height: calc(100svh - var(--site-header-height));
+  margin-inline: auto;
+  padding: clamp(2rem, 7vw, 6rem) var(--layout-gutter);
+}
+
+.page h1 {
+  margin: 0;
+  color: var(--color-red);
+  font: italic 520 clamp(3rem, 9vw, 7rem) / 1 var(--font-editorial);
+  letter-spacing: -0.06em;
+}
+
+.page p {
+  margin: var(--space-3) 0 var(--space-2);
+}
+
+.page a {
+  display: inline-flex;
+  min-height: 2.75rem;
+  align-items: center;
+  gap: var(--space-1);
+  color: var(--color-red);
+  text-underline-offset: 0.2em;
+}

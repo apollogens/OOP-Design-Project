@@ -1,0 +1,50 @@
+.control {
+  margin-block-start: var(--space-3);
+}
+
+.compact {
+  margin-inline: var(--caption-inset);
+}
+
+.control button,
+.compact button {
+  min-height: 2.75rem;
+  border: var(--border-thin) solid var(--color-red);
+  color: var(--color-red);
+  background: transparent;
+  font: 700 0.8rem / 1.15 var(--font-ui);
+  cursor: pointer;
+}
+
+.control button {
+  padding-inline: var(--space-3);
+}
+
+.compact button {
+  padding-inline: clamp(0.25rem, 0.9vw, 0.75rem);
+  font-size: clamp(0.69rem, 1.5vw, 0.8rem);
+}
+
+.control button[aria-disabled="true"],
+.compact button[aria-disabled="true"] {
+  color: var(--color-muted);
+  border-color: var(--color-rule);
+  cursor: default;
+}
+
+.control button:not([aria-disabled="true"]):hover,
+.compact button:not([aria-disabled="true"]):hover {
+  color: var(--color-cream);
+  background: var(--color-red);
+}
+
+.feedback {
+  margin: 0.25rem 0 0;
+  color: var(--color-muted);
+  font-size: 0.75rem;
+  line-height: 1.4;
+}
+
+.feedback:empty {
+  margin: 0;
+}

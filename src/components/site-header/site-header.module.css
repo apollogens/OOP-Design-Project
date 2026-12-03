@@ -1,0 +1,184 @@
+.header {
+  position: relative;
+  z-index: 2;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
+  align-items: center;
+  min-height: var(--site-header-height, 5rem);
+  padding-inline: max(1.05rem, calc(var(--layout-gutter) - 0.3rem))
+    max(0.75rem, calc(var(--layout-gutter) - 1.8rem));
+}
+
+.brand {
+  display: inline-flex;
+  align-items: center;
+  justify-self: start;
+  min-height: 2.75rem;
+  color: var(--color-ink);
+}
+
+.wordmark {
+  display: block;
+  width: clamp(2.65rem, 4.1vw, 3.65rem);
+  height: auto;
+}
+
+.desktopNav {
+  display: flex;
+  gap: clamp(1.5rem, 5.35vw, 6rem);
+  align-items: center;
+  translate: -1.1vw;
+}
+
+.navLink,
+.dropdownLink {
+  color: var(--color-ink);
+  font-size: 0.825rem;
+  font-weight: 700;
+  letter-spacing: 0.17em;
+  text-decoration: none;
+  text-transform: uppercase;
+  transition: color var(--motion-fast) ease;
+}
+
+.navLink {
+  display: grid;
+  min-height: 2.75rem;
+  align-items: center;
+  font-size: 0.85rem;
+  letter-spacing: 0.18em;
+}
+
+.header:has(~ [data-shop]) .navLink[href="/shop"],
+.header:has(~ [data-collections]) .navLink[href="/collections"],
+.header:has(~ [data-about]) .navLink[href="/about"] {
+  color: var(--color-red);
+  text-decoration: underline;
+  text-underline-offset: 0.5em;
+}
+
+.actions {
+  display: flex;
+  gap: clamp(0.65rem, 2.4vw, 2.05rem);
+  align-items: center;
+  justify-self: end;
+}
+
+.cart,
+.trigger {
+  display: inline-flex;
+  min-width: 2.75rem;
+  min-height: 2.75rem;
+  align-items: center;
+  justify-content: center;
+  color: var(--color-ink);
+  transition: color var(--motion-fast) ease;
+}
+
+.cart {
+  gap: 0.375rem;
+  font-size: 0.875rem;
+  font-weight: 650;
+  text-decoration: none;
+}
+
+.trigger {
+  padding: 0;
+  border: 0;
+  background: transparent;
+  cursor: pointer;
+}
+
+.disclosure {
+  position: relative;
+}
+
+.dropdown {
+  position: absolute;
+  inset-block-start: calc(100% + 0.25rem);
+  inset-inline-end: 0;
+  width: min(11.25rem, calc(100vw - 2 * var(--layout-gutter)));
+  padding-inline: 0.75rem;
+  border: var(--border-thin) solid var(--color-rule);
+  border-block-start-color: var(--color-red);
+  background: var(--color-cream);
+  visibility: hidden;
+  opacity: 0;
+  pointer-events: none;
+  transform: translateY(-0.25rem);
+  transition:
+    opacity var(--motion-fast) ease,
+    transform var(--motion-fast) ease,
+    visibility 0s linear var(--motion-fast);
+}
+
+.dropdown[data-open="true"] {
+  visibility: visible;
+  opacity: 1;
+  pointer-events: auto;
+  transform: translateY(0);
+  transition-delay: 0s;
+}
+
+.dropdownLink {
+  display: flex;
+  min-height: 2.75rem;
+  align-items: center;
+  padding-inline: 0.25rem;
+}
+
+.dropdownLink + .dropdownLink {
+  border-block-start: var(--border-thin) solid var(--color-rule);
+}
+
+.dropdownLink:focus-visible {
+  outline-offset: -2px;
+}
+
+.navLink:focus-visible,
+.dropdownLink:focus-visible,
+.cart:focus-visible,
+.trigger:focus-visible,
+.trigger[aria-expanded="true"] {
+  color: var(--color-red);
+}
+
+@media (hover: hover) {
+  .navLink:hover,
+  .dropdownLink:hover,
+  .cart:hover,
+  .trigger:hover {
+    color: var(--color-red);
+  }
+}
+
+@media (max-width: 46rem) {
+  .header {
+    grid-template-columns: 1fr auto;
+  }
+
+  .desktopNav {
+    display: none;
+  }
+
+  .actions {
+    gap: clamp(0.25rem, 1.3vw, 1.1rem);
+  }
+}
+
+@media (scripting: none) {
+  .disclosure {
+    display: none;
+  }
+}
+
+@media (max-width: 46rem) and (scripting: none) {
+  .desktopNav {
+    display: flex;
+    grid-row: 2;
+    grid-column: 1 / -1;
+    flex-wrap: wrap;
+    gap: 0 var(--space-2);
+    translate: none;
+  }
+}

@@ -11,6 +11,7 @@
   --font-ui: "Manrope Variable", system-ui, sans-serif;
   --layout-gutter: clamp(1.25rem, 5vw, 5rem);
   --layout-width: 90rem;
+  --site-header-height: clamp(4.5rem, 6.9vw, 7.25rem);
   --space-1: 0.5rem;
   --space-2: 1rem;
   --space-3: 1.5rem;
@@ -42,4 +43,18 @@ body {
 :focus-visible {
   outline: 2px solid var(--color-red);
   outline-offset: 4px;
+}
+
+.skip-link {
+  position: absolute;
+  z-index: 3;
+  top: var(--space-2);
+  left: var(--space-2);
+  padding: 0.65rem 1rem;
+  background: var(--color-cream);
+  color: var(--color-ink);
+}
+
+.skip-link:not(:focus) {
+  clip-path: inset(50%);
 }

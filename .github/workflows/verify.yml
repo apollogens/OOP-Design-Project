@@ -1,0 +1,84 @@
+name: Verify storefront
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: storefront-${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  verify:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    env:
+      NEXT_TELEMETRY_DISABLED: "1"
+      PLAYWRIGHT_BROWSERS_PATH: .local/playwright-browsers
+      PLAYWRIGHT_HTML_OUTPUT_DIR: .local/playwright/report
+      PLAYWRIGHT_HTML_OPEN: never
+      PLAYWRIGHT_JSON_OUTPUT_FILE: .local/playwright/regression.json
+    steps:
+      - name: Check out source
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Set up Node.js from .nvmrc
+        uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version-file: .nvmrc
+          package-manager-cache: false
+      - name: Install locked dependencies
+        run: npm ci --ignore-scripts
+      - name: Verify source and build
+        run: npm run verify
+      - name: Install browsers for the locked Playwright version
+        run: npm exec --no -- playwright install --with-deps chromium webkit
+      - name: Run production regression matrix
+        run: npm run test:regression -- --reporter=github,html,json
+      - name: Require completed regression cases in both engines
+        run: |
+          node --input-type=module <<'JS'
+          import assert from "node:assert/strict";
+          import { readFileSync } from "node:fs";
+
+          const { stats, suites } = JSON.parse(readFileSync(process.env.PLAYWRIGHT_JSON_OUTPUT_FILE, "utf8"));
+          const projects = new Set();
+
+          function inspect(suite) {
+            for (const spec of suite.specs) {
+              for (const test of spec.tests) {
+                assert.equal(test.expectedStatus, "passed", spec.title);
+                assert.deepEqual(test.results.map(({ status }) => status), ["passed"], spec.title);
+                projects.add(test.projectName);
+              }
+            }
+            for (const child of suite.suites ?? []) inspect(child);
+          }
+
+          for (const suite of suites) inspect(suite);
+          assert.equal(stats.skipped + stats.flaky + stats.unexpected, 0);
+          const matrix = [
+            "chromium", "chromium-retina", "chromium-large", "chromium-tablet",
+            "chromium-mobile", "chromium-small-mobile", "chromium-reduced", "webkit",
+          ];
+          assert.deepEqual([...projects].sort(), matrix.sort(), "The complete regression matrix must execute");
+          console.log(`${stats.expected} passing executions across ${projects.size} projects`);
+          JS
+      # The reviewed Chrome snapshots use macOS ARM64. Linux pixel baselines are pending.
+      - name: Save browser failure diagnostics
+        if: failure()
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: playwright-failure
+          path: |
+            .local/playwright/report/
+            .local/playwright/results/
+            .local/playwright/regression.json
+          include-hidden-files: true
+          if-no-files-found: ignore
+          retention-days: 7

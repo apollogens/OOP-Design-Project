@@ -1,0 +1,98 @@
+.page {
+  max-width: var(--layout-width);
+  min-height: calc(100svh - var(--site-header-height));
+  margin-inline: auto;
+  padding: clamp(0.75rem, 3vw, 2rem) var(--layout-gutter)
+    clamp(2.5rem, 5vw, 4.5rem);
+}
+
+.back {
+  display: inline-flex;
+  min-height: 2.75rem;
+  gap: var(--space-1);
+  align-items: center;
+  color: var(--color-ink);
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-decoration: none;
+  text-transform: uppercase;
+}
+
+.back:is(:hover, :focus-visible) {
+  color: var(--color-red);
+}
+
+.editorial {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 0.92fr);
+  gap: clamp(1.75rem, 5vw, 5rem);
+  align-items: center;
+  padding-block: clamp(1.5rem, 4vw, 3.75rem);
+  border-block-end: var(--border-thin) solid var(--color-rule);
+}
+
+.category {
+  margin: 0 0 var(--space-2);
+  color: var(--color-muted);
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+}
+
+.copy h1 {
+  margin: 0;
+  color: var(--color-red);
+  font: italic 520 clamp(3rem, 7vw, 7.5rem) / 0.95 var(--font-editorial);
+  font-variation-settings: "opsz" 48;
+  letter-spacing: -0.07em;
+  overflow-wrap: anywhere;
+}
+
+.description {
+  max-width: 39ch;
+  margin-block: var(--space-3);
+  line-height: 1.65;
+}
+
+.price {
+  display: flex;
+  gap: var(--space-1) var(--space-2);
+  align-items: baseline;
+  flex-wrap: wrap;
+  margin: 0;
+  font-size: 1.5rem;
+  font-weight: 700;
+}
+
+.price small {
+  color: var(--color-muted);
+  font-size: 0.75rem;
+  font-weight: 600;
+}
+
+.figure {
+  display: grid;
+  place-items: center;
+  min-width: 0;
+  background: radial-gradient(ellipse at 60% 48%, #fff8f1, transparent 70%);
+}
+
+.figure img {
+  display: block;
+  width: min(100%, 28rem);
+  height: min(34rem, 65svh);
+  object-fit: contain;
+  filter: drop-shadow(0.2rem 0.5rem 0.35rem #573d2b38);
+}
+
+@media (max-width: 48rem) {
+  .editorial {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .figure img {
+    height: min(23rem, 108vw);
+  }
+}
