@@ -1,64 +1,107 @@
+<div align="center">
+
 # OOP. — Objects of Protest
 
-**Creative Frontend Engineering / Interactive E-commerce**
+### Интерактивная витрина предметов интерьера
+
+**Next.js · React · TypeScript · CSS Modules**
 
 _Objects that refuse to behave._
 
-![Next.js 16](https://img.shields.io/badge/Next.js-16-171717?logo=nextdotjs)
-![TypeScript 6](https://img.shields.io/badge/TypeScript-6-3178C6?logo=typescript&logoColor=white)
-[![Verify storefront](https://github.com/apollogens/OOP-Design-Project/actions/workflows/verify.yml/badge.svg?branch=main&event=push)](https://github.com/apollogens/OOP-Design-Project/actions/workflows/verify.yml)
+[![Next.js 16](https://img.shields.io/badge/Next.js-16-111827?logo=nextdotjs&logoColor=white)](package.json)
+[![React 19](https://img.shields.io/badge/React-19-149ECA?logo=react&logoColor=white)](package.json)
+[![TypeScript strict](https://img.shields.io/badge/TypeScript-strict-3178C6?logo=typescript&logoColor=white)](tsconfig.json)
+[![GitHub Actions](https://github.com/apollogens/OOP-Design-Project/actions/workflows/verify.yml/badge.svg?branch=main&event=push)](https://github.com/apollogens/OOP-Design-Project/actions/workflows/verify.yml)
 
-OOP. is a frontend engineering portfolio project built around a conceptual store for designer interior objects. Editorial typography, isolated objects, and ornamental glass carry through a responsive catalog and a browser-only shopping flow. The checkout simulates an order using the items in the cart.
+[Интерфейс](#интерфейс) · [Мой вклад](#мой-вклад) · [Frontend-работа](#frontend-работа) · [Запуск](#локальный-запуск) · [Проверки](#проверки)
 
-![OOP. homepage with red editorial typography, a chrome vase, and a red anthurium](docs/media/home.webp)
+</div>
 
-## Break the glass
+![Главная страница OOP с красной типографикой, хромированной вазой и антуриумом](docs/media/home.webp)
 
-Three ornamental plates conceal three products. A pointer or touch impact draws cracks from the point of contact, breaks the glass into projected shards, and reveals the product and its price. Each plate responds independently. Keyboard users and visitors with reduced motion enabled can reveal prices immediately. The native disclosure also works without JavaScript.
+OOP. — портфолио-проект о том, как превратить арт-дирекшн в работающий веб-интерфейс. Витрина объединяет каталог, коллекции, карточки товаров и адаптивную корзину. Главная интеракция — разбить декоративное стекло, чтобы открыть предмет и его цену. Оформление заказа работает в браузере как демонстрация.
+
+## Интерфейс
+
+|                                Каталог до раскрытия                                |                                   Каталог после раскрытия                                   |
+| :--------------------------------------------------------------------------------: | :-----------------------------------------------------------------------------------------: |
+| ![Три товара за декоративными стеклянными пластинами](docs/media/shop-locked.webp) | ![Раскрытые товары с ценами и кнопками добавления в корзину](docs/media/shop-revealed.webp) |
+
+|                              Коллекции                               |                                        О проекте                                        |
+| :------------------------------------------------------------------: | :-------------------------------------------------------------------------------------: |
+| ![Три коллекции в хромированных рамках](docs/media/collections.webp) | ![Страница About с красной типографикой и декоративной тарелкой](docs/media/about.webp) |
 
 <details>
-<summary>Watch one glass reveal</summary>
+<summary><strong>Посмотреть эффект разбития стекла</strong></summary>
 
-![The middle plate cracks and breaks away to reveal the Arc Candleholder and its price](docs/media/glass-reveal.gif)
+![Средняя пластина трескается и рассыпается, открывая подсвечник и его цену](docs/media/glass-reveal.gif)
 
 </details>
 
-## Storefront gallery
+<details>
+<summary><strong>Корзина на десктопе и мобильном экране</strong></summary>
 
-| Shop before reveal                                                                      | Shop after reveal                                                                                     |
-| --------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------- |
-| ![Shop with three products behind individual glass plates](docs/media/shop-locked.webp) | ![The three products revealed with prices and add-to-cart controls](docs/media/shop-revealed.webp)    |
-| **Collections**                                                                         | **About**                                                                                             |
-| ![Three editorial collection panels framed in chrome](docs/media/collections.webp)      | ![About with red italic typography, brand copy and a cropped ornamental plate](docs/media/about.webp) |
+|                                                        Десктоп                                                        |                                               Мобильный экран                                               |
+| :-------------------------------------------------------------------------------------------------------------------: | :---------------------------------------------------------------------------------------------------------: |
+| <img src="docs/media/cart.webp" width="650" alt="Десктопная корзина с тремя товарами, количеством и итоговой суммой"> | <img src="docs/media/mobile.webp" width="200" alt="Мобильная корзина со списком товаров и итоговой суммой"> |
 
-| Cart on desktop                                                                                                       | Cart on mobile                                                                                        |
-| --------------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------- |
-| <img src="docs/media/cart.webp" width="650" alt="Desktop cart with three product silhouettes, quantities and totals"> | <img src="docs/media/mobile.webp" width="200" alt="Mobile cart with stacked product rows and totals"> |
+Снимок мобильной корзины сделан в браузере при ширине 390 CSS-пикселей. Полноразмерный кадр включает итог заказа ниже первого экрана.
 
-The gallery uses full-page browser captures. Desktop views use a 1331 × 751 CSS px viewport at DPR 1. The mobile cart uses a 390 × 844 CSS px viewport at DPR 2 and includes content below the fold. [Capture details](docs/media/manifest.json)
+</details>
 
-## Engineering highlights
+Все кадры и запись сняты с работающей production-сборки с демонстрационными данными. [Параметры съёмки и происхождение материалов](docs/media/manifest.json)
 
-The stack is Next.js 16 App Router, React 19, strict TypeScript 6, CSS Modules, Zustand 5, and Playwright 1.65.
+## Мой вклад
 
-- **Glass rendering.** SVG and CSS animate the cracks inside each plate's outline. Canvas 2D clips the plate texture to each fragment, projects rotation and depth into screen space, and draws the depth-sorted shards. Animation state and cleanup stay local to the individual product.
-- **Routing and content.** The App Router renders editorial pages and prices from a typed catalog. Collection links set a URL parameter, and Shop applies the filter on the server. Product pages use the same catalog IDs and prices.
-- **Cart and checkout.** A Zustand store restores a versioned `localStorage` payload after mount. The storage boundary checks catalog IDs and quantity bounds. Prices are calculated from catalog values in integer minor units. Demo confirmation holds an order summary in the browser and clears the cart.
-- **Assets and loading.** Manifest-backed `picture` sources select responsive alpha WebPs. Product silhouettes and materials are separate layers. The glass renderer is scoped to Shop.
-- **Interaction and verification.** Native links and disclosure keep the catalog accessible without scripts. Keyboard activation, reduced motion, focus transitions, and storage recovery are covered by existing Playwright regressions. Desktop pixel snapshots are reviewed on macOS.
+Я сформулировал концепцию и визуальное направление OOP., отобрал референсы и определил требования к страницам, интеракции с товарами и демо-заказу. Принимал решения по адаптации макетов, полным силуэтам товаров в корзине и демонстрационному формату оформления. Проверял визуальные итерации и основные сценарии на работающей витрине. В написании кода, генерации и обработке изображений, тестировании и аудите помогали ИИ-агенты.
 
-## Architecture
+## Frontend-работа
+
+### Вёрстка и компоненты
+
+- Главная, каталог, коллекции, About, карточки товаров и корзина собраны на Next.js App Router. CSS Modules изолируют стили, а общие переменные задают цвет, типографику и отступы.
+- Оформление меняется вместе с шириной экрана. В корзине сохраняются полные силуэты объектов, а итог заказа на узких экранах находится под списком товаров.
+- Серверный каталог связывает коллекции, карточки и цены. Фильтр коллекции передаётся в URL, поэтому ссылку на подборку можно открыть напрямую.
+
+### Интерактивное стекло
+
+- SVG и CSS показывают трещины от точки касания. Canvas 2D вращает осколки, проецирует их на плоскость и рисует в порядке глубины.
+- Каждая карточка управляет своей анимацией. Обработчики, таймеры и кадры освобождаются при уходе с маршрута или смене подборки.
+- При управлении с клавиатуры и настройке уменьшенного движения цена открывается сразу. Нативный элемент раскрытия работает и без JavaScript.
+
+### Корзина и типизация
+
+- Zustand хранит корзину в общем для интерфейса хранилище. После монтирования клиент восстанавливает состояние из `localStorage`, проверяя версию данных, идентификаторы товаров и количество.
+- Источник цены — типизированный каталог. Расчёты выполняются в целых минимальных единицах валюты. Демо-подтверждение сохраняет сводку в текущем экране и очищает корзину.
+- TypeScript работает в режиме `strict`. Сохранённые в браузере данные проверяются перед использованием.
+
+### Изображения и загрузка
+
+- Товары и декоративные материалы хранятся отдельными слоями. Браузер подбирает размер WebP через `picture`. Модуль анимации загружается на маршруте Shop.
+- В локальном замере Chrome при 320 и 390 CSS-пикселях, DPR 2, передача изображений Shop сократилась с **842 243 до 729 056 байт**, примерно на **13,4%**. Замер проведён на production-сборке через loopback с отключённым кэшем. [Детали замеров](docs/STATUS.md)
+
+## Стек
+
+| Область   | Инструменты                                           |
+| --------- | ----------------------------------------------------- |
+| Интерфейс | Next.js 16 App Router, React 19, TypeScript 6         |
+| Вёрстка   | CSS Modules, CSS-переменные, Grid, Flexbox            |
+| Графика   | SVG, CSS, Canvas 2D, адаптивные WebP                  |
+| Состояние | Zustand 5, версионированное хранение в `localStorage` |
+| Проверки  | ESLint, Prettier, Node test runner, Playwright        |
+
+## Архитектура
 
 ```mermaid
 flowchart TD
-    app["Next.js routes and layout"]
-    catalog["Typed product and collection catalog"]
-    header["Shared UI and site header"]
-    glass["Shop: per-product GlassReveal"]
+    app["Маршруты и layout Next.js"]
+    catalog["Типизированный каталог"]
+    header["Общая навигация"]
+    glass["Shop · раскрытие товаров"]
     provider["CartProvider"]
-    store["Zustand cart store"]
+    store["Корзина Zustand"]
     storage["Browser localStorage"]
-    checkout["Demo checkout"]
+    checkout["Демо-оформление"]
 
     app --> header
     app --> catalog
@@ -72,31 +115,28 @@ flowchart TD
     store <--> storage
 ```
 
-[Architecture details](docs/ARCHITECTURE.md) · [Engineering case study](docs/PORTFOLIO.md)
+[Архитектура](docs/ARCHITECTURE.md) · [Инженерный кейс](docs/PORTFOLIO.md)
 
-## Quality and performance
+## Локальный запуск
 
-| Evidence            | Result                                                                                                                |
-| ------------------- | --------------------------------------------------------------------------------------------------------------------- |
-| Unit tests          | 10 tests covering price calculation, cart mutations, and persistence                                                  |
-| Local browser suite | 44 unique regression scenarios across 109 runs, plus 5 macOS visual scenarios using 7 baselines. All 114 runs passed. |
-| GitHub Actions      | Ubuntu CI passed formatting, lint, types, unit tests, build, and all 109 Chromium and WebKit regression runs          |
-| Native Safari       | On macOS Safari 26.6, a demo order was completed and the cart stayed empty after reload                               |
-
-The local full suite covered the application and test tree at `4d07935`. The [successful GitHub Actions run](https://github.com/apollogens/OOP-Design-Project/actions/runs/47210219738) covered `e0ab7a2`, which has the same application and test tree. Pixel comparisons use the existing macOS baselines. [Verification record](docs/STATUS.md)
-
-In a cold local Chrome measurement at 320 and 390 CSS px, DPR 2, responsive product derivatives reduced Shop image transfer from 842,243 B to 729,056 B, about **13.4%**. The production build ran on loopback with the cache disabled.
-
-## Getting started
-
-Use Node.js 26.14.0 from `.nvmrc` and npm 11.21.3.
+Нужны Node.js 26.14.0 и npm 11.21.3.
 
 ```sh
 npm ci --ignore-scripts
 NEXT_TELEMETRY_DISABLED=1 npm run dev
 ```
 
-Open [the local storefront](http://127.0.0.1:3000). The verification script runs the source checks and builds the production app. With Google Chrome available, install the matching Playwright WebKit and run the production matrix:
+Откройте [http://127.0.0.1:3000](http://127.0.0.1:3000).
+
+## Проверки
+
+| Проверка                     | Подтверждённый результат                                                                            |
+| ---------------------------- | --------------------------------------------------------------------------------------------------- |
+| Unit-тесты                   | 10 успешных тестов логики корзины и восстановления данных                                           |
+| Локальная регрессия          | 44 сценария, 109 успешных запусков                                                                  |
+| Визуальные проверки на macOS | 5 сценариев, 7 эталонных снимков                                                                    |
+| GitHub Actions на Ubuntu     | Сборка и 109 регрессионных запусков в Chromium и WebKit прошли на опубликованной проверенной версии |
+| Нативный macOS Safari        | Пройден сценарий от раскрытия цены до демо-заказа и перезагрузки корзины                            |
 
 ```sh
 NEXT_TELEMETRY_DISABLED=1 npm run verify
@@ -104,12 +144,6 @@ PLAYWRIGHT_BROWSERS_PATH=.local/playwright-browsers npm exec --no -- playwright 
 OOP_TEST_SERVER=production npm run test:regression
 ```
 
-## Contribution
+Последняя команда использует локальный Google Chrome и браузер WebKit из Playwright. [История запусков CI](https://github.com/apollogens/OOP-Design-Project/actions/workflows/verify.yml) · [Подробности проверок](docs/STATUS.md)
 
-The owner created the concept and art direction, supplied references and requirements, and directed decisions including full product silhouettes and demo-only checkout. The owner managed iterations and reviewed the visual and functional results. AI agents assisted with implementation, image generation and processing, testing, and release audits.
-
-## Known limitations
-
-- Physical iPhone testing and Linux visual baselines are pending. Owner visual acceptance of About, mobile commerce, and this portfolio selection is open. [Verification record](docs/STATUS.md)
-- The source repository is public. Hosted preview and production deployment are pending. [Deployment plan](docs/DEPLOYMENT.md)
-- Source licensing remains an owner decision. Asset provenance and distribution decisions are tracked separately. [Source and asset notices](docs/NOTICES.md)
+Открыты проверка на физическом iPhone, визуальные эталоны для Linux и размещение проекта на хостинге. [Сведения об исходниках и материалах](docs/NOTICES.md)

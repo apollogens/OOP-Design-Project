@@ -2,7 +2,7 @@
 
 ## Phase 08.2 portfolio presentation · 2026-12-04
 
-The public baseline is `main` at `e0ab7a2`, with `foundation` at `0e473e1`. The presentation is ready for local owner review.
+The verified application baseline was published at `e0ab7a2`, with `foundation` at `0e473e1`. The owner approved GitHub publication of the portfolio media and requested a Russian README following the structure of the owner's FirstDeal project.
 
 | Check                                | Status  | Evidence                                                                                                                                                                                                                                                                                       |
 | ------------------------------------ | ------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -12,7 +12,7 @@ The public baseline is `main` at `e0ab7a2`, with `foundation` at `0e473e1`. The 
 | Built-in browser tab                 | BLOCKED | The in-app browser host returned unavailable. Playwright Chrome provided the production recording and focused browser check.                                                                                                                                                                   |
 | Full local suite and pixel snapshots | NOT RUN | Reused the verified application and test tree's 10 unit results, 109 regressions, and five macOS visual scenarios with seven baselines. Reused the native macOS Safari walkthrough and the earlier local image-transfer measurement.                                                           |
 
-The published baseline has four commits with a non-noreply author and committer address. The local documentation commit uses the same previously published identity. Portfolio copy and media, remaining distribution decisions, and publication of the new commit await owner approval.
+The published baseline has four commits with a non-noreply author and committer address. The portfolio commits use the same previously published identity. The portfolio publication covers the repository presentation. Source licensing and hosted deployment are separate decisions.
 
 ## Local Git checkpoint · 2026-12-04
 
@@ -282,4 +282,4 @@ The screenshots of each animation state and detailed timing records are private.
 
 ## Release continuation
 
-The source baseline and its verified workflow run are public. Review the portfolio update, confirm the applicable asset rights and metadata disclosure for publication, and authorize its push separately. A protected preview and remaining acceptance checks precede production. [Deployment](DEPLOYMENT.md)
+The source baseline and verified workflow run are public. A protected preview and the remaining acceptance checks precede production. [Deployment](DEPLOYMENT.md)
