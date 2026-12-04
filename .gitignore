@@ -3,6 +3,7 @@
 /out/
 /.npm-cache/
 /.local/
+/.tmp/review/
 /coverage/
 /test-results/
 /playwright-report/

@@ -1,0 +1,125 @@
+{
+  "applicationBaseline": "e0ab7a20b6d884ffd8f3d9e92cc5dcf110319450",
+  "approvalContext": "The media contains the application imagery from the approved storefront baseline. Review this selection before publishing it. Reuse and distribution follow the source and asset notices.",
+  "captureGroups": {
+    "desktop": {
+      "provenance": "Phase 08 Chrome production storefront captures re-encoded as WebP at their original pixel dimensions.",
+      "viewportCssPixels": {
+        "width": 1331,
+        "height": 751
+      },
+      "devicePixelRatio": 1,
+      "fullPage": true
+    },
+    "mobile": {
+      "provenance": "Phase 08 Chrome production cart capture from an emulated phone viewport with demo items, re-encoded as WebP.",
+      "viewportCssPixels": {
+        "width": 390,
+        "height": 844
+      },
+      "devicePixelRatio": 2,
+      "fullPage": true
+    },
+    "demo": {
+      "provenance": "Phase 08.2 Playwright recording of the local Chrome production build, converted to animated GIF.",
+      "viewportCssPixels": {
+        "width": 1440,
+        "height": 900
+      },
+      "devicePixelRatio": 1,
+      "fullPage": false
+    }
+  },
+  "assets": [
+    {
+      "path": "about.webp",
+      "format": "webp",
+      "width": 1331,
+      "height": 751,
+      "bytes": 74108,
+      "sha256": "1d1f7fcc842b37c026b5be0ba132994e3121a8afa94acb190d3450acc09b7664",
+      "captureGroup": "desktop",
+      "publicationStatus": "awaiting owner approval for portfolio publication",
+      "verification": "Compared with the production capture and checked layout, text readability, proportions, and absence of browser chrome or identifying information."
+    },
+    {
+      "path": "cart.webp",
+      "format": "webp",
+      "width": 1331,
+      "height": 823,
+      "bytes": 41864,
+      "sha256": "34b8d0f7c5d40e91162d7b4abf0208fc5280a9626a560a6d3bb0d259b41615c0",
+      "captureGroup": "desktop",
+      "publicationStatus": "awaiting owner approval for portfolio publication",
+      "verification": "Compared with the production capture and checked layout, text readability, proportions, and absence of browser chrome or identifying information."
+    },
+    {
+      "path": "collections.webp",
+      "format": "webp",
+      "width": 1331,
+      "height": 773,
+      "bytes": 85854,
+      "sha256": "bf129ddd900947980f906e947ba0af657355a202977d3e47001f06c2512ef46e",
+      "captureGroup": "desktop",
+      "publicationStatus": "awaiting owner approval for portfolio publication",
+      "verification": "Compared with the production capture and checked layout, text readability, proportions, and absence of browser chrome or identifying information."
+    },
+    {
+      "path": "glass-reveal.gif",
+      "format": "gif",
+      "width": 880,
+      "height": 550,
+      "bytes": 945419,
+      "sha256": "15ac68b45740cb03968c3f99058627f73eabd737a0f273ecd9b2c5f8c2b0aa49",
+      "frames": 33,
+      "durationMs": 2860,
+      "captureGroup": "demo",
+      "publicationStatus": "awaiting owner approval for portfolio publication",
+      "verification": "Visually checked the locked, impact, shattering, and revealed frames, including a legible price and complete add-to-cart control."
+    },
+    {
+      "path": "home.webp",
+      "format": "webp",
+      "width": 1331,
+      "height": 751,
+      "bytes": 70128,
+      "sha256": "ee30dd286c2d855df0873da16d14770d492788dace7cea9dc711ae01e010fc54",
+      "captureGroup": "desktop",
+      "publicationStatus": "awaiting owner approval for portfolio publication",
+      "verification": "Compared with the production capture and checked layout, text readability, proportions, and absence of browser chrome or identifying information."
+    },
+    {
+      "path": "mobile.webp",
+      "format": "webp",
+      "width": 780,
+      "height": 1998,
+      "bytes": 54736,
+      "sha256": "28a0cb4bbcb3809ec2d064f941d87b77c10020bf8a73c8af26a9bd842b4efe99",
+      "captureGroup": "mobile",
+      "publicationStatus": "awaiting owner approval for portfolio publication",
+      "verification": "Compared with the production capture and checked layout, text readability, proportions, and absence of browser chrome or identifying information."
+    },
+    {
+      "path": "shop-locked.webp",
+      "format": "webp",
+      "width": 1331,
+      "height": 782,
+      "bytes": 84212,
+      "sha256": "8d77cac9bfe02e2338b4cd28b317cd2a1ad411a61688a2803538c6f3289bc30f",
+      "captureGroup": "desktop",
+      "publicationStatus": "awaiting owner approval for portfolio publication",
+      "verification": "Compared with the production capture and checked layout, text readability, proportions, and absence of browser chrome or identifying information."
+    },
+    {
+      "path": "shop-revealed.webp",
+      "format": "webp",
+      "width": 1331,
+      "height": 856,
+      "bytes": 48350,
+      "sha256": "ef243efe8972c8bf1d9aa5044a195c98b821a1b4eee984756c28bb7dd09fd492",
+      "captureGroup": "desktop",
+      "publicationStatus": "awaiting owner approval for portfolio publication",
+      "verification": "Compared with the production capture and checked layout, text readability, proportions, and absence of browser chrome or identifying information."
+    }
+  ]
+}

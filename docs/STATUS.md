@@ -1,5 +1,19 @@
 # Verification status
 
+## Phase 08.2 portfolio presentation · 2026-12-04
+
+The public baseline is `main` at `e0ab7a2`, with `foundation` at `0e473e1`. The presentation is ready for local owner review.
+
+| Check                                | Status  | Evidence                                                                                                                                                                                                                                                                                       |
+| ------------------------------------ | ------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Published source and CI              | PASS    | Remote refs and ancestry checked. [Run 47210219738](https://github.com/apollogens/OOP-Design-Project/actions/runs/47210219738) passed on `e0ab7a2`, including 109 Ubuntu Chromium and WebKit regression runs.                                                                                  |
+| Portfolio documents and media        | PASS    | Checked local links, the Mermaid graph and implementation boundaries, and all eight media fingerprints, dimensions, and formats. Visually reviewed each still and key frames of the demonstration. [Media manifest](media/manifest.json)                                                       |
+| New production recording             | PASS    | Built with `NEXT_TELEMETRY_DISABLED=1 npm run build` and recorded Shop at 1440 × 900 in Chrome. The existing Chromium pointer-impact smoke passed. The animation revealed the price and its add-to-cart control with no observed console, hydration, or asset errors in the recording session. |
+| Built-in browser tab                 | BLOCKED | The in-app browser host returned unavailable. Playwright Chrome provided the production recording and focused browser check.                                                                                                                                                                   |
+| Full local suite and pixel snapshots | NOT RUN | Reused the verified application and test tree's 10 unit results, 109 regressions, and five macOS visual scenarios with seven baselines. Reused the native macOS Safari walkthrough and the earlier local image-transfer measurement.                                                           |
+
+The published baseline has four commits with a non-noreply author and committer address. The local documentation commit uses the same previously published identity. Portfolio copy and media, remaining distribution decisions, and publication of the new commit await owner approval.
+
 ## Local Git checkpoint · 2026-12-04
 
 The checkpoint updates the README and records verification of the storefront at `e3a0f07`. Application files, dependencies, CI configuration, and visual baselines were unchanged.
@@ -14,14 +28,14 @@ The checkpoint updates the README and records verification of the storefront at 
 
 The candidate prepares the English storefront for a proposed v1.0.0. The source and test tree was committed as `4d079359a11aef8a280c56ca1b7a48b337bb55be` on local `main`.
 
-| Gate                   | Status  | Evidence                                                                                                                                                                                                                                                                                            |
-| ---------------------- | ------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| A · Local candidate    | PASS    | LOCAL CANDIDATE READY. The committed application and tests passed fresh installation, build and the complete local browser matrix.                                                                                                                                                                  |
-| B · GitHub publication | BLOCKED | The public origin has no branches or tags. Author and committer metadata in the history contain a configured email address outside GitHub's noreply domain. Resolve its disclosure, confirm applicable asset distribution rights and authorize the exact push first. Existing history is preserved. |
-| B · GitHub Actions     | NOT RUN | The pinned Ubuntu 24.04 workflow builds once and runs the Chromium and WebKit regression matrix. Linux pixel baselines await runner-generated evidence and deliberate review.                                                                                                                       |
-| C · Protected preview  | NOT RUN | Vercel is proposed. Account, plan and deployment authorization are pending.                                                                                                                                                                                                                         |
-| D · Owner acceptance   | PENDING | About, mobile Cart, Checkout and confirmation require owner approval. Physical iPhone verification and source licensing are open.                                                                                                                                                                   |
-| E · Production release | NOT RUN | Publication follows successful CI, protected preview and owner authorization.                                                                                                                                                                                                                       |
+| Gate                   | Status  | Evidence                                                                                                                                                                                                              |
+| ---------------------- | ------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| A · Local candidate    | PASS    | LOCAL CANDIDATE READY. The committed application and tests passed fresh installation, build and the complete local browser matrix.                                                                                    |
+| B · GitHub publication | PASS    | Public origin contains `main` at `e0ab7a2` and `foundation` at `0e473e1`. All four original commits were verified on GitHub.                                                                                          |
+| B · GitHub Actions     | PASS    | [Run 47210219738](https://github.com/apollogens/OOP-Design-Project/actions/runs/47210219738) passed on `e0ab7a2`, including all 109 Ubuntu Chromium and WebKit regression runs. Linux pixel baselines remain pending. |
+| C · Protected preview  | NOT RUN | Vercel is proposed. Account, plan and deployment authorization are pending.                                                                                                                                           |
+| D · Owner acceptance   | PENDING | About, mobile Cart, Checkout and confirmation require owner approval. Physical iPhone verification and source licensing are open.                                                                                     |
+| E · Production release | NOT RUN | Publication follows successful CI, protected preview and owner authorization.                                                                                                                                         |
 
 | Verification            | Status  | Evidence                                                                                                                                                                                                                                                                                                                                                                                                                |
 | ----------------------- | ------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -40,7 +54,7 @@ The initial release runs exposed an ambiguous 404 robots selector and an unstabl
 
 The five macOS visual scenarios use Chrome 158.0.8127.89, macOS 26.6.1 ARM64, 1440 × 900 CSS px, DPR 1, reduced motion and bundled fonts. The reviewed pixel differences for Cart and locked Shop are confined to the English text. Those two PNGs were updated selectively. The other five PNGs retained their fingerprints. Review and update snapshots only on a matching environment.
 
-The 12 curated production screenshots and a 2.84-second 1280 × 720 WebM are in the ignored `.local/portfolio-media/phase-08/` directory, with a manifest. Diagnostic logs and diffs are under `.local/qa/phase-08/`. Only the reviewed visual-test PNGs and the social JPEG are included in the repository. See [asset and source notices](NOTICES.md) and the [deployment plan](DEPLOYMENT.md).
+The Phase 08 source checkpoint contains the reviewed visual-test PNGs and social JPEG. The original screenshots, recording, and diagnostics remain in private QA. Phase 08.2 lists the separate portfolio derivatives. See [asset and source notices](NOTICES.md) and the [deployment plan](DEPLOYMENT.md).
 
 ## Phase 06.1 and Phase 07 · 2026-12-03
 
@@ -65,7 +79,7 @@ The audit found no P0 issues. Zustand keeps each tab's cart in its own store, hy
 | Accessibility               | PASS    | Keyboard focus and dismissal, landmarks and headings, accessible control names, native disclosure, reduced motion, and status were exercised. At 320 CSS px the longest Shop caption wraps and the three add targets exceed 24 × 24 CSS px. Full assistive-technology and WCAG conformance audits are NOT RUN.                                   |
 | Physical iPhone             | NOT RUN | Browser emulation and native desktop Safari are available. See the [physical-device checklist](#physical-iphone-acceptance-checklist).                                                                                                                                                                                                           |
 
-Private evidence is under `.local/qa/phase-07/`. Screenshots include all primary routes, the Shop locked, in motion and revealed, the compact navigation, and three Cart fill states. Chromium covers 1920, 1440, 1332, 1024, 768, 390, 375, and 320 CSS px plus 737 and 623 px near layout changes at DPR 1 and 2. Playwright WebKit covers its regression matrix and the 390 px route capture. The built-in browser is optional for this gate. Native Safari and both automated engines provided current evidence.
+The supporting captures and diagnostics are private. Screenshots include all primary routes, the Shop locked, in motion and revealed, the compact navigation, and three Cart fill states. Chromium covers 1920, 1440, 1332, 1024, 768, 390, 375, and 320 CSS px plus 737 and 623 px near layout changes at DPR 1 and 2. Playwright WebKit covers its regression matrix and the 390 px route capture. The built-in browser is optional for this gate. Native Safari and both automated engines provided current evidence.
 
 ### Performance and security
 
@@ -108,7 +122,7 @@ Production measurements use Chrome 158.0.8127.89, cold loopback transfers with b
 
 Empty Cart fetched no product art. Populated Cart used 125,412 B at desktop DPR 2 and 93,508 B at 390 px DPR 2. Use 100,000 B as the three-line DPR 1 Cart image budget and 130,000 B at DPR 2. The current Arc Candleholder has one verified size. Cart, Checkout, and About did not request the glass renderer. Cart to Checkout requested the route payload, one script, one stylesheet, and the icon. The sampled commerce routes reached a maximum cumulative layout shift of 0.00853. These are laboratory observations. React profiling and field metrics are NOT RUN. The provider and header subscribe to narrow state, and the browser tests verify that other Shop cards retain their reveal state and layout during additions.
 
-Private screenshots and logs are under `.local/qa/phase-06/`. The Cart and checkout layouts beyond the approved desktop Cart source are provisional. Owner review remains open for the narrow Cart layout and checkout presentation. Physical-device testing is the recommended next acceptance phase.
+The supporting screenshots and logs are private. The Cart and checkout layouts beyond the approved desktop Cart source are provisional. Owner review remains open for the narrow Cart layout and checkout presentation. Physical-device testing is the recommended next acceptance phase.
 
 ## Phase 05 acceptance · 2026-12-03
 
@@ -126,7 +140,7 @@ Phase status is **PARTIAL**. The Collections and About routes are implemented an
 | Built-in browser                           | BLOCKED | The browser access host was unavailable.                                                                                                                                                                                                                |
 | Physical iPhone                            | NOT RUN | Mobile checks used desktop browser emulation.                                                                                                                                                                                                           |
 
-Production screenshots, asset mattes, and request data are private in `.local/qa/phase-05/`. Chrome 158 measured cold loopback transfers including request overhead. JavaScript and image counts below cover initial navigation and image decode. The same frame URL is downloaded once per Collections visit and reused three times. About uses a single image.
+The supporting production screenshots, asset mattes, and request data are private. Chrome 158 measured cold loopback transfers including request overhead. JavaScript and image counts below cover initial navigation and image decode. The same frame URL is downloaded once per Collections visit and reused three times. About uses a single image.
 
 | Route and viewport                     | JavaScript |    Images | Shop renderer requested |
 | -------------------------------------- | ---------: | --------: | ----------------------- |
@@ -155,7 +169,7 @@ The final pass preserved the catalog, approved assets, and glass renderer. Nativ
 | Built-in browser               | BLOCKED | The browser access host was unavailable. The production smoke ran in native Safari and Playwright.                                                                                                                                                                                                                                                |
 | Physical iPhone                | NOT RUN | Touch emulation passed. See the physical device checklist below.                                                                                                                                                                                                                                                                                  |
 
-Fresh screenshots and measurements are private under `.local/qa/phase-04-acceptance/`. The comparison uses Chrome 158 production builds over loopback with the cache disabled, at 1440 × 900 DPR 1 and 390 × 844 DPR 2.
+The supporting screenshots and measurements are private. The comparison uses Chrome 158 production builds over loopback with the cache disabled, at 1440 × 900 DPR 1 and 390 × 844 DPR 2.
 
 | Measurement                                | Archived Phase 03 prototype |                         Final Phase 04 Shop |
 | ------------------------------------------ | --------------------------: | ------------------------------------------: |
@@ -180,7 +194,7 @@ The desktop, tablet, and mobile Shop now use one row of three independent items.
 | Built-in browser                           | BLOCKED | The browser access host was unavailable.                                                                                                                                                                   |
 | Physical phone                             | NOT RUN | Mobile interactions used browser touch emulation with DPR 2.                                                                                                                                               |
 
-Private evidence is under `.local/qa/glass-refinement/`. The final Chrome loopback sample transferred 842,243 image bytes across six resources, up from 644,641 bytes before the refinement. Each plate was fetched once. Route JavaScript transfer was 156,917 bytes, up from 155,731 bytes. Desktop disclosure through three overlapping animations took 1.257–1.264 s and the emulated touch sample took 1.261 s. The callback interval at the 95th percentile was 16.7 ms in each sample. These timings describe one local run with cache disabled.
+The supporting records are private. The final Chrome loopback sample transferred 842,243 image bytes across six resources, up from 644,641 bytes before the refinement. Each plate was fetched once. Route JavaScript transfer was 156,917 bytes, up from 155,731 bytes. Desktop disclosure through three overlapping animations took 1.257–1.264 s and the emulated touch sample took 1.261 s. The callback interval at the 95th percentile was 16.7 ms in each sample. These timings describe one local run with cache disabled.
 
 ## Phase 04 verification
 
@@ -198,7 +212,7 @@ Private evidence is under `.local/qa/glass-refinement/`. The final Chrome loopba
 
 ## Phase 04 visual and performance evidence
 
-The 1332 × 750 reference and the production browser view were compared directly. Native Chrome captures cover that reference ratio, 1440 × 900 DPR 2, 768 × 1024 DPR 2, and 390 × 844 DPR 2. Playwright WebKit captured 1332 × 750. The local evidence directory is `.local/qa/phase-04/`. The remaining visual differences come from the available standalone plate and product assets and their approximate compositing.
+The 1332 × 750 reference and the production browser view were compared directly. Native Chrome captures cover that reference ratio, 1440 × 900 DPR 2, 768 × 1024 DPR 2, and 390 × 844 DPR 2. Playwright WebKit captured 1332 × 750. The supporting captures are private. The remaining visual differences come from the available standalone plate and product assets and their approximate compositing.
 
 | Chrome loopback sample                                   | Phase 03 prototype |                         Phase 04 catalog |
 | -------------------------------------------------------- | -----------------: | ---------------------------------------: |
@@ -256,7 +270,7 @@ The desktop comparison confirmed the position of the arch, the display hierarchy
 
 These are cache-disabled loopback transfers including request overhead. At 1440 × 900 DPR 2 the browser loaded the 1145 × 1374 vase and 1774 × 887 tray. They reached 1.05×/0.99× and 0.77×/0.64× physical coverage, respectively. The comparable unthrottled samples put LCP at 24–220 ms before and 20–80 ms after, with the highest recorded CLS at 0.0192 and 0.0217. These timings describe local runs and vary between runs.
 
-The native before and after screenshots and their selected URLs, image rectangles, encoded dimensions, transforms, and byte measurements are in `.local/qa/phase-02.1/`. The owner-supplied references recovered from the project conversation are private.
+The before and after screenshots and the detailed asset measurements are private. The owner-supplied references recovered from the project conversation are private.
 
 ## Phase 03 evidence
 
@@ -264,8 +278,8 @@ The local Shop placeholder transferred 141,370 bytes of JavaScript. The new rout
 
 In a separate Chrome loopback run without screenshots during motion, impact-to-reveal took 1.010 s at 1440 × 900 desktop and 1.012 s at 390 × 844 emulated touch and DPR 2. The median `requestAnimationFrame` interval was 16.7 ms and the 95th percentile was 16.7 ms in each sample. These are callback intervals on one workstation. Physical-device frame delivery and optical accuracy require separate evaluation. The effect uses a 2.5D treatment with authored cuts, alpha, shadows, and CSS transforms.
 
-Private before, locked, cracking, shattering, and revealed screenshots and timing JSON are under `.local/qa/phase-03/`. The reviewed screenshot baselines are in `tests/visual/__snapshots__/`. See [Graphics architecture](ARCHITECTURE.md) for the alternative renderers considered.
+The screenshots of each animation state and detailed timing records are private. The reviewed screenshot baselines are in `tests/visual/__snapshots__/`. See [Graphics architecture](ARCHITECTURE.md) for the alternative renderers considered.
 
 ## Release continuation
 
-Resolve the Git identity disclosure and asset rights before authorizing a push. Verify the GitHub workflow on that exact commit, then review the protected preview and complete or waive the remaining owner acceptance checks. [Deployment](DEPLOYMENT.md)
+The source baseline and its verified workflow run are public. Review the portfolio update, confirm the applicable asset rights and metadata disclosure for publication, and authorize its push separately. A protected preview and remaining acceptance checks precede production. [Deployment](DEPLOYMENT.md)
